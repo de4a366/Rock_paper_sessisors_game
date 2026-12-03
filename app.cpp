@@ -88,7 +88,7 @@ void diplayresult(int countplayer,int countcomp)
 }
 int main()
 {
-        int countplayer = 0,countcomp = 0;
+    int countplayer = 0,countcomp = 0;
     int round;
     cout << "Enter number of rounds you want to play : ";
     cin >> round;
